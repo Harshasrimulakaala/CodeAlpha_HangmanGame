@@ -1,2 +1,2 @@
-# Harsha-sri
+# CodeAlpha_HangmanGame
 python Hangman Game
